@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { connect } from 'react-redux';
-import submitData from 'actions/submitAction';
+import submitData from '../actions/submitAction';
 
 import { Grid, Modal, Typography, Table as MuiTable, TableBody, TableCell, TablePagination, TableRow, Checkbox, IconButton, SvgIcon } from '@material-ui/core';
 
@@ -372,7 +372,7 @@ class Table extends React.Component {
 								<div>
 									<Snackbar open={openSnack} message={errorMessage} onClose={this.handleCloseMessage} />
 									<form ref={(el) => this.registerFormRef = el} className='form-component' onSubmit={(e) => this.handleSubmit(e)}>
-										<Grid container spacing={24}>
+										<Grid container spacing={3}>
 											<Grid item>
 												<div className='label-section'>
 													<label>Title: <span className='required'>*</span></label>
@@ -403,7 +403,7 @@ class Table extends React.Component {
 												<TextField name='lastName' onChange={this.onFieldChanged} value={formData.lastName} />
 											</Grid>
 										</Grid>
-										<Grid container spacing={24}>
+										<Grid container spacing={3}>
 											<Grid item>
 												<div className='label-section'>
 													<label>Birthday: <span className='required'>*</span></label>
@@ -426,7 +426,7 @@ class Table extends React.Component {
 												/>
 											</Grid>
 										</Grid>
-										<Grid container spacing={24}>
+										<Grid container spacing={3}>
 											<Grid item>
 												<div className='label-section'>
 													<label>CitizenID: </label>
@@ -436,7 +436,7 @@ class Table extends React.Component {
 												<TextField name='citizenId' onChange={this.onFieldChanged} value={formData.citizenId} />
 											</Grid>
 										</Grid>
-										<Grid container spacing={24}>
+										<Grid container spacing={3}>
 											<Grid item>
 												<div className='label-section'>
 													<label>Gender: </label>
@@ -451,7 +451,7 @@ class Table extends React.Component {
 												/>
 											</Grid>
 										</Grid>
-										<Grid container spacing={24}>
+										<Grid container spacing={3}>
 											<Grid item>
 												<div className='label-section'>
 													<label>Mobile Phone: <span className='required'>*</span></label>
@@ -474,7 +474,7 @@ class Table extends React.Component {
 												<TextField name='mobileNumber' onChange={this.onFieldChanged} value={formData.mobileNumber} />
 											</Grid>
 										</Grid>
-										<Grid container spacing={24}>
+										<Grid container spacing={3}>
 											<Grid item>
 												<div className='label-section'>
 													<label>Passport No: </label>
@@ -484,7 +484,7 @@ class Table extends React.Component {
 												<TextField name='passportNo' onChange={this.onFieldChanged} value={formData.passportNo} />
 											</Grid>
 										</Grid>
-										<Grid container spacing={24}>
+										<Grid container spacing={3}>
 											<Grid item>
 												<div className='label-section'>
 													<label>Expected Salary: <span className='required'>*</span></label>

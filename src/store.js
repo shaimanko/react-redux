@@ -1,5 +1,5 @@
 import { createStore } from 'redux';
-import submitReducer from 'reducers/submitReducer';
+import submitReducer from './reducers/submitReducer';
 
 function configureStore(state = { 
   // data: mockUpData

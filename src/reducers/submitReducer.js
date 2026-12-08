@@ -1,4 +1,4 @@
-export default (state, action) => {
+const submitReducer = (state, action) => {
   const newData = state.data;
   switch (action.type) {
     case 'create':
@@ -11,6 +11,7 @@ export default (state, action) => {
         data: newData,
         response: 'success'
       };
+
     case 'edit':
       const updateData = action.formData;
       const recordId = action.formData.recordId;
@@ -64,3 +65,5 @@ export default (state, action) => {
       return state;
   }
 };
+
+export default submitReducer;

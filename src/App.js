@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { connect } from 'react-redux';
-import submitData from 'actions/submitAction';
+import submitData from './actions/submitAction';
 
 // import { SnackbarContentDangerResponse, SnackbarContentSuccessResponse } from './components/SnackbarContent';
 
@@ -198,7 +198,7 @@ class App extends React.Component {
         <Paper className='registration-section'>
         <Snackbar open={openSnack} message={errorMessage || success} onClose={this.handleClose} />
           <form ref={(el) => this.registerFormRef = el} className='form-component' onSubmit={(e) => this.handleSubmit(e)}>
-            <Grid container spacing={24}>
+            <Grid container spacing={3}>
               <Grid item>
                 <div className='label-section'>
                   <label>Title: <span className='required'>*</span></label>
@@ -229,7 +229,7 @@ class App extends React.Component {
                 <TextField name='lastName' onChange={this.onFieldChanged} />
               </Grid>
             </Grid>
-            <Grid container spacing={24}>
+            <Grid container spacing={3}>
               <Grid item>
                 <div className='label-section'>
                   <label>Birthday: <span className='required'>*</span></label>
@@ -252,7 +252,7 @@ class App extends React.Component {
                 />
               </Grid>
             </Grid>
-            <Grid container spacing={24}>
+            <Grid container spacing={3}>
               <Grid item>
                 <div className='label-section'>
                   <label>CitizenID: </label>
@@ -262,7 +262,7 @@ class App extends React.Component {
                 <TextField name='citizenId' onChange={this.onFieldChanged} />
               </Grid>
             </Grid>
-            <Grid container spacing={24}>
+            <Grid container spacing={3}>
               <Grid item>
                 <div className='label-section'>
                   <label>Gender: </label>
@@ -277,7 +277,7 @@ class App extends React.Component {
                 />
               </Grid>
             </Grid>
-            <Grid container spacing={24}>
+            <Grid container spacing={3}>
               <Grid item>
                 <div className='label-section'>
                   <label>Mobile Phone: <span className='required'>*</span></label>
@@ -300,7 +300,7 @@ class App extends React.Component {
                 <TextField name='mobileNumber' onChange={this.onFieldChanged} />
               </Grid>
             </Grid>
-            <Grid container spacing={24}>
+            <Grid container spacing={3}>
               <Grid item>
                 <div className='label-section'>
                   <label>Passport No: </label>
@@ -310,7 +310,7 @@ class App extends React.Component {
                 <TextField name='passportNo' onChange={this.onFieldChanged} />
               </Grid>
             </Grid>
-            <Grid container spacing={24}>
+            <Grid container spacing={3}>
               <Grid item>
                 <div className='label-section'>
                   <label>Expected Salary: <span className='required'>*</span></label>
